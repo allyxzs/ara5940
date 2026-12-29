@@ -1,0 +1,10 @@
+name: ara5940
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Water on the Property Planner — Map of springs, wells and dams on the property (ARA 5940, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5940:
+    main: src/main.cr
